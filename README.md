@@ -120,10 +120,14 @@ reproducible example under [`docs/referencias/`](docs/referencias/):
   variable on line 57 (`n.cut.tl` inside the upper sweep) and aborts on low `max.runs`;
   `robust.rank()` writes `P[, 1] > -P[, 2]` on line 52. In addition, `rob.cases()` aborts on
   its own documented example due to a scoping regression in `admisc::negate()` (`admisc >= 0.38`,
-  wrapper around `invert()`). Reported twice by email to the maintainer with no reply; full
-  audit in [`docs/auditoria-setmethods-4.1.md`](docs/auditoria-setmethods-4.1.md)
+  wrapper around `invert()`). Reported twice by email to the maintainer with no reply, and since
+  2026-11-05 as a public issue
+  ([nenaoana/SetMethods#1](https://github.com/nenaoana/SetMethods/issues/1)), still
+  unanswered; full audit in [`docs/auditoria-setmethods-4.1.md`](docs/auditoria-setmethods-4.1.md)
   ([full reprex](docs/referencias/auditoria-setmethods-4.1-reprex.R),
-  [`rob.fit` reprex](docs/referencias/robfit-solucion-media-ignorada.R))
+  [`rob.fit` reprex](docs/referencias/robfit-solucion-media-ignorada.R)). The audit is
+  available as a preprint: Núñez (2026), *Silent Optimistic Bias in QCA Robustness Testing*,
+  SocArXiv, [doi:10.31235/osf.io/5jrha](https://doi.org/10.31235/osf.io/5jrha)
 - `SetMethods` 4.1 — `esa()` excludes rows by writing directly into the `OUT` column of the
   truth-table object. That route leaves no trace in `tt$call`, so it does not survive a
   rebuild: if `minimize()` is then called with any truth-table-construction argument, the

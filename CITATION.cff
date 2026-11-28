@@ -42,6 +42,16 @@ keywords:
   - Shiny
 license: MIT
 references:
+  - type: article
+    title: "Silent Optimistic Bias in QCA Robustness Testing: Loop Defects in SetMethods, an Algebraic Audit Inequality, and Evidence from Published Studies"
+    authors:
+      - family-names: "Núñez"
+        given-names: "Javier"
+        orcid: "https://orcid.org/0009-0003-9770-4986"
+    year: 2026
+    journal: "SocArXiv"
+    status: preprint
+    doi: "10.31235/osf.io/5jrha"
   - type: book
     title: "Redesigning Social Inquiry: Fuzzy Sets and Beyond"
     authors:
