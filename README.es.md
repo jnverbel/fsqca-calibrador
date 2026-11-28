@@ -121,10 +121,14 @@ documentado con un ejemplo reproducible en [`docs/referencias/`](docs/referencia
   equivocada en la línea 57 (`n.cut.tl` en el barrido superior) y aborta con `max.runs` bajo;
   `robust.rank()` contiene `P[, 1] > -P[, 2]` en la línea 52. Además, `rob.cases()` aborta
   con el ejemplo oficial por una regresión de *scoping* en `admisc::negate()` (`admisc >= 0.38`,
-  envoltorio de `invert()`). Reportado dos veces por correo a la mantenedora sin respuesta;
-  auditoría completa en [`docs/auditoria-setmethods-4.1.md`](docs/auditoria-setmethods-4.1.md)
+  envoltorio de `invert()`). Reportado dos veces por correo a la mantenedora sin respuesta y,
+  desde el 2026-11-05, en un issue público
+  ([nenaoana/SetMethods#1](https://github.com/nenaoana/SetMethods/issues/1)), aún sin
+  respuesta; auditoría completa en [`docs/auditoria-setmethods-4.1.md`](docs/auditoria-setmethods-4.1.md)
   ([reprex integral](docs/referencias/auditoria-setmethods-4.1-reprex.R),
-  [reprex `rob.fit`](docs/referencias/robfit-solucion-media-ignorada.R))
+  [reprex `rob.fit`](docs/referencias/robfit-solucion-media-ignorada.R)). La auditoría está
+  publicada como preprint: Núñez (2026), *Silent Optimistic Bias in QCA Robustness Testing*,
+  SocArXiv, [doi:10.31235/osf.io/5jrha](https://doi.org/10.31235/osf.io/5jrha)
 - `SetMethods` 4.1 — `esa()` excluye filas escribiendo directamente sobre la columna `OUT`
   del objeto. Esa vía no deja rastro en `tt$call`, así que no sobrevive a una reconstrucción
   de la tabla: si después se llama a `minimize()` con cualquier argumento de construcción de
